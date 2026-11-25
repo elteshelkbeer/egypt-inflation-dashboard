@@ -1,0 +1,14 @@
+category_id,category_name,short_name,weight
+ALL,All Items (headline),Headline,100.0
+CLOTHING,Clothing & Footwear,Clothing,4.38
+COMMS,Communications,Communications,2.76
+EDUCATION,Education,Education,5.49
+FOOD,Food & Non-Alcoholic Beverages,Food & drink,32.73
+FURNISH,Furnishings & Household Equipment,Furnishings,3.93
+HEALTH,Health,Health,8.59
+HOUSING,"Housing, Water, Electricity & Fuels",Housing & utilities,19.46
+MISC,Miscellaneous Goods & Services,Miscellaneous,4.37
+RECREATION,Culture & Recreation,Recreation,2.24
+RESTAURANTS,Restaurants & Hotels,Restaurants & hotels,4.98
+TOBACCO,Alcoholic Beverages & Tobacco,Alcohol & tobacco,4.41
+TRANSPORT,Transport,Transport,6.66
