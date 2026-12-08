@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Egypt's inflation, 2010 to 2026</title>
+<style>
+:root{
+  --bg:#0F1216; --ink:#E8E3D8; --dim:#8B939C; --gold:#CFA94E; --slate:#6E7884;
+  --grid:#22262D; --rule:#272C34; --panel:#171B21;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.wrap{max-width:1040px;margin:0 auto;padding:76px 34px 90px}
+.serif,h1,h2,.big{font-family:Georgia,"Times New Roman",Times,serif;font-weight:400}
+.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 22px}
+h1{font-size:42px;line-height:1.14;margin:0 0 20px;letter-spacing:-.012em}
+.standfirst{font-size:17px;line-height:1.6;color:var(--dim);max-width:60ch;margin:0 0 40px}
+.reading{border-top:1px solid var(--rule);padding-top:24px;margin:0 0 14px;font-size:19px;line-height:1.62;max-width:66ch;color:#DED8CC}
+.reading em{font-style:normal;color:var(--gold)}
+section.blk{margin:64px 0 0}
+.blk-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+h2{font-size:23px;line-height:1.25;margin:0;letter-spacing:-.005em}
+h2 .no{color:var(--gold);font-size:13px;letter-spacing:.14em;margin-right:12px;vertical-align:2px}
+.unit{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:0}
+.spacer{flex:1 1 auto}
+.ctl{display:inline-flex;border:1px solid var(--rule);border-radius:2px;overflow:hidden}
+.ctl button{appearance:none;background:transparent;border:0;color:var(--dim);font:inherit;font-size:12.5px;letter-spacing:.01em;padding:6px 13px;cursor:pointer;transition:color .12s,background .12s}
+.ctl button+button{border-left:1px solid var(--rule)}
+.ctl button[aria-pressed="true"]{background:#1C2128;color:var(--ink)}
+.ctl button:hover{color:var(--ink)}
+.ctl button:focus-visible{outline:1px solid var(--gold);outline-offset:-1px}
+.chart{position:relative;margin:20px 0 0}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:#181C23;border:1px solid #2E343D;border-radius:2px;
+  padding:9px 11px;font-size:12.5px;line-height:1.55;color:var(--ink);white-space:nowrap;z-index:6;
+  box-shadow:0 10px 26px rgba(0,0,0,.45)}
+.tip .m{color:var(--dim);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px}
+.tip .r{display:flex;gap:16px;justify-content:space-between}
+.tip .v{font-family:Georgia,Times,serif;font-size:13px}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:7px;vertical-align:1.5px}
+.note{font-size:14px;line-height:1.62;color:var(--dim);max-width:78ch;margin:20px 0 0}
+.note b{color:var(--ink);font-weight:500}
+.src{margin-top:74px;border-top:1px solid var(--rule);padding-top:24px;font-size:13px;line-height:1.7;color:var(--dim);max-width:82ch}
+.src b{color:var(--ink);font-weight:500}
+@media (max-width:700px){
+  .chart{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+  .chart svg{min-width:720px}
+}
+@media (max-width:620px){
+  .wrap{padding:48px 20px 64px}
+  h1{font-size:31px}
+  .reading{font-size:17px}
+  h2{font-size:20px}
+  .unit{display:none}
+  .tip{font-size:12px}
+  .chart{margin-left:-20px;margin-right:-20px}
+  .chart svg{min-width:680px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="kicker">Egypt &middot; Consumer prices</p>
+    <h1>Egypt's inflation, 2010 to 2026</h1>
+    <p class="standfirst">Monthly urban consumer prices from CAPMAS, published through the Central Bank of Egypt. 190 months, July 2010 to April 2026, read three ways: over time, across the twelve spending divisions, and against the food basket. Hover or tap any chart for the figures behind it.</p>
+  </header>
+
+  <p class="reading">Three shocks sit in this record. The 2016 float, the 2023 currency crisis, and the 2026 war shock. The last two came out of different baskets: <em>food led 2023</em>, and <em>housing and fuel lead 2026</em>. That shift is the story, and it is visible only if you read the divisions rather than the headline.</p>
+
+  <section class="blk">
+    <div class="blk-head">
+      <h2><span class="no">01</span>Headline inflation</h2>
+      <p class="unit">Annual change, %</p>
+    </div>
+    <figure class="chart" id="c1"></figure>
+    <p class="note">Peak 37.9% in September 2023. Deepest trough since the rebasing: 3.4% in August 2020. The 2016 float moved the rate from 13.6% in October to 19.4% in November, and it peaked at 33.0% in July 2017. CAPMAS rebased the index to 2018/19 = 100 in July 2019, so monthly change starts in August 2019: July 2019 is the first month of the new base and has no earlier month to compare with. An annual change needs twelve months on the same base, so the annual line is blank from July 2019 to June 2020 and resumes in July 2020. The two families are <b>not spliced</b>. The shaded band marks where the annual line is blank.</p>
+  </section>
+
+  <section class="blk">
+    <div class="blk-head">
+      <h2><span class="no">02</span>Two waves, two baskets</h2>
+      <p class="unit">Annual change by division, %</p>
+      <span class="spacer"></span>
+      <div class="ctl" role="group" aria-label="Period" id="p2">
+        <button data-v="a" aria-pressed="false">Sep 2023</button>
+        <button data-v="b" aria-pressed="false">Apr 2026</button>
+        <button data-v="both" aria-pressed="true">Both</button>
+      </div>
+    </div>
+    <figure class="chart" id="c2"></figure>
+    <p class="note">September 2023 was food: food and drink at 73.6%, alcohol and tobacco at 55.1%, restaurants at 43.1%, against housing at 7.1%. April 2026 is the mirror image: housing 38.5%, transport 29.2%, food and drink 6.7%. Weights differ: food is 32.7% of the basket, housing 19.5%, transport 6.7%. A 40% move in housing reaches the headline differently from a 40% move in food, which is why the two waves hit households differently even where the headline reads the same.</p>
+  </section>
+
+  <section class="blk">
+    <div class="blk-head">
+      <h2><span class="no">03</span>Monthly against annual</h2>
+      <p class="unit">% change</p>
+      <span class="spacer"></span>
+      <div class="ctl" role="group" aria-label="Series" id="p3">
+        <button data-v="yoy" aria-pressed="false">Annual</button>
+        <button data-v="mom" aria-pressed="false">Monthly</button>
+        <button data-v="both" aria-pressed="true">Both</button>
+      </div>
+    </div>
+    <figure class="chart" id="c3"></figure>
+    <p class="note">Monthly rates are the noisier series, and they go negative: the largest single-month rise in the record is +11.3% in February 2024, the month of the float, and the largest fall is 3.4% in December 2018. Annual rates smooth those swings out, which is why interviews ask for both.</p>
+  </section>
+
+  <section class="blk">
+    <div class="blk-head">
+      <h2><span class="no">04</span>The food basket</h2>
+      <p class="unit">Index, 2018/19 = 100</p>
+    </div>
+    <figure class="chart" id="c4"></figure>
+    <p class="note">A food basket that cost 100 in 2018/19 cost 319.9 in April 2026. The all-items basket cost 287.0. Food has run 11% ahead of the general index over the period. Both series start in July 2019, the first month of the current base, so this comparison sits entirely inside one index family.</p>
+  </section>
+
+  <p class="src"><b>Source.</b> CAPMAS urban consumer price index, monthly, via the Central Bank of Egypt. July 2010 to April 2026. Annual change is the twelve-month change in the index; monthly change is the one-month change. CAPMAS rebased the index to 2018/19 = 100 in July 2019: monthly change starts in August 2019, since July 2019 has no earlier month on the new base, and annual change starts in July 2020, since a twelve-month change needs twelve months on the same base. The two index families are not chained here. Division figures are the published category indices; the March 2025 reading for culture and recreation is unpublished and is skipped. Data and method: github.com/elteshelkbeer/egypt-inflation-dashboard.</p>
+
+</div>
+
+<script>
+var D = {"months":["2010-07","2010-08","2010-09","2010-10","2010-11","2010-12","2011-01","2011-02","2011-03","2011-04","2011-05","2011-06","2011-07","2011-08","2011-09","2011-10","2011-11","2011-12","2012-01","2012-02","2012-03","2012-04","2012-05","2012-06","2012-07","2012-08","2012-09","2012-10","2012-11","2012-12","2013-01","2013-02","2013-03","2013-04","2013-05","2013-06","2013-07","2013-08","2013-09","2013-10","2013-11","2013-12","2014-01","2014-02","2014-03","2014-04","2014-05","2014-06","2014-07","2014-08","2014-09","2014-10","2014-11","2014-12","2015-01","2015-02","2015-03","2015-04","2015-05","2015-06","2015-07","2015-08","2015-09","2015-10","2015-11","2015-12","2016-01","2016-02","2016-03","2016-04","2016-05","2016-06","2016-07","2016-08","2016-09","2016-10","2016-11","2016-12","2017-01","2017-02","2017-03","2017-04","2017-05","2017-06","2017-07","2017-08","2017-09","2017-10","2017-11","2017-12","2018-01","2018-02","2018-03","2018-04","2018-05","2018-06","2018-07","2018-08","2018-09","2018-10","2018-11","2018-12","2019-01","2019-02","2019-03","2019-04","2019-05","2019-06","2019-07","2019-08","2019-09","2019-10","2019-11","2019-12","2020-01","2020-02","2020-03","2020-04","2020-05","2020-06","2020-07","2020-08","2020-09","2020-10","2020-11","2020-12","2021-01","2021-02","2021-03","2021-04","2021-05","2021-06","2021-07","2021-08","2021-09","2021-10","2021-11","2021-12","2022-01","2022-02","2022-03","2022-04","2022-05","2022-06","2022-07","2022-08","2022-09","2022-10","2022-11","2022-12","2023-01","2023-02","2023-03","2023-04","2023-05","2023-06","2023-07","2023-08","2023-09","2023-10","2023-11","2023-12","2024-01","2024-02","2024-03","2024-04","2024-05","2024-06","2024-07","2024-08","2024-09","2024-10","2024-11","2024-12","2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03","2026-04"],"yoy":[null,null,null,null,null,null,null,null,null,null,null,null,10.38,8.52,8.2,7.1,9.06,9.48,8.57,9.2,9.07,8.79,8.33,7.25,6.38,6.4,6.23,6.71,4.32,4.66,6.32,8.26,7.59,8.08,8.18,9.77,10.3,9.78,10.14,10.46,12.9,11.69,11.34,9.76,9.78,8.89,8.23,8.23,11.03,11.47,11.15,11.81,9.1,10.11,9.69,10.56,11.53,10.98,13.14,11.38,8.34,7.93,9.19,9.74,11.12,11.06,10.05,9.11,9.04,10.27,12.29,13.97,14.0,15.42,14.11,13.57,19.43,23.3,28.16,30.24,30.89,31.46,29.72,29.75,32.98,31.93,31.58,30.8,25.96,21.87,17.07,14.37,13.32,13.14,11.46,14.36,13.51,14.23,15.99,17.69,15.66,11.98,12.72,14.35,14.17,13.01,14.08,9.39,null,null,null,null,null,null,null,null,null,null,null,null,4.23,3.36,3.67,4.55,5.72,5.43,4.36,4.45,4.42,4.09,4.83,4.92,5.46,5.65,6.56,6.26,5.49,5.88,7.17,8.79,10.54,13.13,13.48,13.1,13.6,14.56,15.09,16.23,18.77,21.35,25.91,32.0,32.6,30.54,32.73,35.76,36.45,37.44,37.91,35.86,34.55,33.64,29.79,35.67,33.37,32.59,28.19,27.49,25.69,26.24,26.45,26.5,25.52,24.07,23.94,12.84,13.59,13.91,16.85,14.87,13.87,12.0,11.67,12.53,12.29,12.27,11.87,13.44,15.17,14.89],"mom":[null,2.86,1.67,1.37,-0.81,-0.63,1.0,0.09,1.35,1.25,0.18,0.44,1.22,1.12,1.37,0.34,1.01,-0.25,0.17,0.67,1.24,0.98,-0.24,-0.57,0.41,1.14,1.2,0.79,-1.26,0.08,1.75,2.5,0.61,1.44,-0.15,0.9,0.89,0.66,1.53,1.08,0.93,-0.99,1.42,1.05,0.63,0.62,-0.75,0.9,3.5,1.06,1.25,1.68,-1.53,-0.06,1.03,1.86,1.51,0.12,1.18,-0.67,0.68,0.67,2.43,2.19,-0.29,-0.12,0.12,0.99,1.44,1.25,3.03,0.82,0.7,1.93,1.26,1.71,4.85,3.12,4.06,2.63,1.95,1.69,1.66,0.84,3.2,1.13,1.0,1.11,0.98,-0.23,-0.04,0.27,1.01,1.53,0.15,3.46,2.44,1.78,2.55,2.59,-0.76,-3.41,0.62,1.72,0.85,0.5,1.1,-0.79,null,0.65,-0.03,1.0,-0.3,-0.18,0.67,0.0,0.66,1.22,0.0,0.09,0.37,-0.19,0.28,1.85,0.82,-0.45,-0.36,0.09,0.63,0.9,0.71,0.18,0.88,0.0,1.14,1.56,0.09,-0.09,0.85,1.61,2.25,3.26,1.03,-0.16,1.33,0.85,1.61,2.56,2.28,2.08,4.64,6.52,2.71,1.66,2.72,2.12,1.84,1.58,1.95,1.04,1.3,1.39,1.63,11.35,0.98,1.06,-0.68,1.56,0.41,2.03,2.12,1.08,0.51,0.21,1.53,1.38,1.65,1.34,1.88,-0.16,-0.47,0.36,1.81,1.86,0.3,0.19,1.17,2.8,3.2,1.09],"idxMonths":["2019-07","2019-08","2019-09","2019-10","2019-11","2019-12","2020-01","2020-02","2020-03","2020-04","2020-05","2020-06","2020-07","2020-08","2020-09","2020-10","2020-11","2020-12","2021-01","2021-02","2021-03","2021-04","2021-05","2021-06","2021-07","2021-08","2021-09","2021-10","2021-11","2021-12","2022-01","2022-02","2022-03","2022-04","2022-05","2022-06","2022-07","2022-08","2022-09","2022-10","2022-11","2022-12","2023-01","2023-02","2023-03","2023-04","2023-05","2023-06","2023-07","2023-08","2023-09","2023-10","2023-11","2023-12","2024-01","2024-02","2024-03","2024-04","2024-05","2024-06","2024-07","2024-08","2024-09","2024-10","2024-11","2024-12","2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03","2026-04"],"food":[102.2,103.2,101.4,99.5,98.0,97.6,99.2,99.2,99.8,103.4,103.0,101.5,100.6,99.0,98.7,98.9,101.6,100.3,98.7,98.7,100.9,103.2,104.8,105.0,105.5,105.5,109.2,110.3,109.8,108.7,111.0,116.1,120.8,130.0,130.8,128.5,129.1,129.9,132.9,136.7,142.7,149.2,164.2,187.8,196.9,201.2,209.3,213.1,217.3,222.6,230.7,234.1,234.7,239.5,242.8,283.4,285.4,282.7,274.1,281.2,282.0,287.1,294.7,298.0,292.4,288.1,293.3,294.0,304.3,299.7,304.2,300.6,291.6,293.0,298.7,302.4,294.4,292.3,298.9,307.4,322.0,319.9],"allItems":[103.7,104.4,104.4,105.4,105.1,104.9,105.6,105.6,106.3,107.6,107.6,107.7,108.1,107.9,108.2,110.2,111.1,110.6,110.2,110.3,111.0,112.0,112.8,113.0,114.0,114.0,115.3,117.1,117.2,117.1,118.1,120.0,122.7,126.7,128.0,127.8,129.5,130.6,132.7,136.1,139.2,142.1,148.7,158.4,162.7,165.4,169.9,173.5,176.7,179.5,183.0,184.9,187.3,189.9,193.0,214.9,217.0,219.3,217.8,221.2,222.1,226.6,231.4,233.9,235.1,235.6,239.2,242.5,246.5,249.8,254.5,254.1,252.9,253.8,258.4,263.2,264.0,264.5,267.6,275.1,283.9,287.0],"div":[{"n":"Food & drink","w":32.73,"a":73.59,"b":6.74},{"n":"Alcohol & tobacco","w":4.41,"a":55.11,"b":17.29},{"n":"Restaurants & hotels","w":4.98,"a":43.06,"b":12.05},{"n":"Furnishings","w":3.93,"a":38.14,"b":12.55},{"n":"Recreation","w":2.24,"a":34.16,"b":16.18},{"n":"Miscellaneous","w":4.37,"a":26.8,"b":11.96},{"n":"Clothing","w":4.38,"a":20.69,"b":14.19},{"n":"Health","w":8.59,"a":20.06,"b":9.29},{"n":"Transport","w":6.66,"a":12.93,"b":29.23},{"n":"Education","w":5.49,"a":11.34,"b":18.73},{"n":"Housing & utilities","w":19.46,"a":7.1,"b":38.5},{"n":"Communications","w":2.76,"a":1.61,"b":0.81}]};
+var GOLD="#CFA94E", SLATE="#6E7884", INK="#E8E3D8", DIM="#8B939C", GRID="#22262D", RULE="#2A3038";
+var MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function ml(ym){var p=ym.split("-");return MON[+p[1]-1]+" "+p[0];}
+function pct(v){return v.toFixed(1)+"%";}
+function sgn(v){return (v>0?"+":"")+v.toFixed(1)+"%";}
+function t(x,y,s,o){o=o||{};return '<text x="'+x+'" y="'+y+'" font-size="'+(o.s||11)+'" fill="'+(o.c||DIM)+'"'+(o.a?' text-anchor="'+o.a+'"':'')+(o.w?' font-weight="'+o.w+'"':'')+(o.ls?' letter-spacing="'+o.ls+'"':'')+'>'+s+'</text>';}
+function svg(W,H,inner){return '<svg viewBox="0 0 '+W+' '+H+'" role="img">'+inner+'</svg>';}
+
+function hoverX(host,W,pts){
+  var svgEl=host.querySelector("svg"), tip=host.querySelector(".tip");
+  var cross=svgEl.querySelector("[data-cross]"), dots=svgEl.querySelectorAll("[data-dot]");
+  function place(clientX){
+    if(!pts.length) return;
+    var r=svgEl.getBoundingClientRect(), vx=(clientX-r.left)/r.width*W, bi=0, bd=1e9, i, d;
+    for(i=0;i<pts.length;i++){d=Math.abs(pts[i].x-vx); if(d<bd){bd=d;bi=i;}}
+    var p=pts[bi];
+    if(cross){cross.setAttribute("x1",p.x);cross.setAttribute("x2",p.x);cross.style.opacity="1";}
+    for(i=0;i<dots.length;i++){
+      var row=p.rows[i];
+      if(row&&row.y!=null){dots[i].setAttribute("cx",p.x);dots[i].setAttribute("cy",row.y);dots[i].setAttribute("fill",row.c);dots[i].style.opacity="1";}
+      else{dots[i].style.opacity="0";}
+    }
+    var html='<div class="m">'+p.label+'</div>';
+    for(i=0;i<p.rows.length;i++){var rw=p.rows[i];html+='<div class="r"><span><i class="dot" style="background:'+rw.c+'"></i>'+rw.n+'</span><span class="v">'+rw.f+'</span></div>';}
+    tip.innerHTML=html; tip.hidden=false;
+    var hr=host.getBoundingClientRect(), hw=host.clientWidth, px=clientX-hr.left+host.scrollLeft, tw=tip.offsetWidth;
+    var left = px < hw*0.58 ? px+16 : px-16-tw;
+    left=Math.max(0,Math.min(hw-tw,left));
+    tip.style.left=left+"px"; tip.style.top="0px";
+  }
+  function hide(){tip.hidden=true; if(cross)cross.style.opacity="0"; for(var i=0;i<dots.length;i++)dots[i].style.opacity="0";}
+  svgEl.addEventListener("mousemove",function(e){place(e.clientX);});
+  svgEl.addEventListener("mouseleave",hide);
+  svgEl.addEventListener("touchstart",function(e){if(e.touches[0])place(e.touches[0].clientX);},{passive:true});
+  svgEl.addEventListener("touchmove",function(e){if(e.touches[0])place(e.touches[0].clientX);},{passive:true});
+}
+
+function frame(W,H,inner,nDots){
+  var s="";
+  for(var i=0;i<(nDots||2);i++) s+='<circle data-dot r="3.4" fill="'+GOLD+'" style="opacity:0"/>';
+  return svg(W,H,inner+'<line data-cross y1="0" y2="'+H+'" stroke="'+RULE+'" stroke-width="1" style="opacity:0"/>'+s);
+}
+
+/* ---------- 01 headline ---------- */
+function chart1(){
+  var W=1000,H=320,m={t:34,r:118,b:38,l:46},iw=W-m.l-m.r,ih=H-m.t-m.b;
+  var n=D.months.length,ymax=40;
+  function X(i){return m.l+iw*(i/(n-1));}
+  function Y(v){return m.t+ih*(1-v/ymax);}
+  var s="",i,v;
+  for(v=0;v<=40;v+=10){
+    s+='<line x1="'+m.l+'" x2="'+(m.l+iw)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="'+GRID+'"/>';
+    s+=t(m.l-12,Y(v)+4,v+"%",{a:"end"});
+  }
+  var ticks=[2011,2014,2017,2020,2023,2026];
+  for(i=0;i<ticks.length;i++){
+    var j=-1;for(var k=0;k<n;k++){if(D.months[k]===ticks[i]+"-01"){j=k;break;}}
+    if(j<0)continue;
+    s+='<line x1="'+X(j)+'" x2="'+X(j)+'" y1="'+(m.t+ih)+'" y2="'+(m.t+ih+5)+'" stroke="'+RULE+'"/>';
+    s+=t(X(j),m.t+ih+21,ticks[i],{a:"middle"});
+  }
+  // gap band
+  var g0=-1,g1=-1;
+  for(i=0;i<n;i++){if(D.months[i]==="2019-07"&&g0<0)g0=i;if(D.months[i]==="2020-06")g1=i;}
+  if(g0>=0&&g1>=0){
+    var gx0=X(g0)-iw/(n-1)*0.5, gx1=X(g1)+iw/(n-1)*0.5;
+    s+='<rect x="'+gx0+'" y="'+m.t+'" width="'+(gx1-gx0)+'" height="'+ih+'" fill="#FFFFFF" opacity="0.028"/>';
+    s+='<line x1="'+gx0+'" x2="'+gx0+'" y1="'+m.t+'" y2="'+(m.t+ih)+'" stroke="'+RULE+'" stroke-dasharray="3 4"/>';
+    s+='<line x1="'+gx1+'" x2="'+gx1+'" y1="'+m.t+'" y2="'+(m.t+ih)+'" stroke="'+RULE+'" stroke-dasharray="3 4"/>';
+    s+=t((gx0+gx1)/2,m.t+ih-9,"no annual rate",{a:"middle",s:10.5,c:"#7E868F"});
+  }
+  // line, split at nulls
+  var runs=[],cur=[];
+  for(i=0;i<n;i++){
+    if(D.yoy[i]==null){if(cur.length){runs.push(cur);cur=[];}}
+    else cur.push([X(i),Y(D.yoy[i])]);
+  }
+  if(cur.length)runs.push(cur);
+  for(i=0;i<runs.length;i++){
+    var d="M"+runs[i].map(function(p){return p[0].toFixed(1)+" "+p[1].toFixed(1);}).join("L");
+    s+='<path d="'+d+'" fill="none" stroke="'+GOLD+'" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>';
+  }
+  // last value label
+  var last=n-1; while(D.yoy[last]==null)last--;
+  s+='<circle cx="'+X(last)+'" cy="'+Y(D.yoy[last])+'" r="3" fill="'+GOLD+'"/>';
+  s+=t(X(last)+9,Y(D.yoy[last])+4,ml(D.months[last]),{s:11,c:INK});
+  s+=t(X(last)+9,Y(D.yoy[last])+19,pct(D.yoy[last]),{s:13,c:GOLD});
+  // annotations
+  function ann(a,b,dx,dy){
+    var bi=-1,bv=-1e9;
+    for(var k=0;k<n;k++){if(D.months[k]>=a&&D.months[k]<=b&&D.yoy[k]!=null&&D.yoy[k]>bv){bv=D.yoy[k];bi=k;}}
+    if(bi<0)return "";
+    var out='<circle cx="'+X(bi)+'" cy="'+Y(bv)+'" r="2.6" fill="'+INK+'" opacity="0.85"/>';
+    out+=t(X(bi)+dx,Y(bv)+dy,pct(bv)+"  "+ml(D.months[bi]),{a:"end",s:11,c:"#B9B2A4"});
+    return out;
+  }
+  s+=ann("2016-06","2018-06",-10,-12);
+  s+=ann("2023-01","2024-06",-10,-12);
+  // hover points
+  var pts=[];
+  for(i=0;i<n;i++){ if(D.yoy[i]==null) continue;
+    pts.push({x:X(i),label:ml(D.months[i]),rows:[{n:"Annual change",f:pct(D.yoy[i]),c:GOLD,y:Y(D.yoy[i])}]});
+  }
+  return {html:frame(W,H,s,1),W:W,pts:pts};
+}
+
+/* ---------- 02 divisions ---------- */
+function chart2(mode){
+  var rows=D.div.slice();
+  if(mode==="a") rows.sort(function(x,y){return y.a-x.a;});
+  else if(mode==="b") rows.sort(function(x,y){return y.b-x.b;});
+  else rows.sort(function(x,y){return y.a-x.a;});
+  var W=1000,lab=196,right=96,rh=36,top=32,rowsN=rows.length;
+  var H=top+rowsN*rh+34, iw=W-lab-right;
+  var mx=0; rows.forEach(function(r){ mx=Math.max(mx, mode==="a"?r.a:(mode==="b"?r.b:Math.max(r.a,r.b))); });
+  mx=Math.ceil(mx/20)*20;
+  function X(v){return lab+iw*(v/mx);}
+  var s="",i;
+  for(i=0;i<=mx;i+=20){
+    s+='<line x1="'+X(i)+'" x2="'+X(i)+'" y1="'+top+'" y2="'+(top+rowsN*rh)+'" stroke="'+GRID+'"/>';
+    s+=t(X(i),top+rowsN*rh+22,i+"%",{a:"middle"});
+  }
+  for(i=0;i<rowsN;i++){
+    var r=rows[i], y=top+i*rh;
+    s+=t(lab-14,y+rh/2+4,r.n,{a:"end",s:12.5,c:INK});
+    if(mode==="both"){
+      s+='<rect x="'+lab+'" y="'+(y+7)+'" width="'+Math.max(1,X(r.a)-lab)+'" height="9" fill="'+SLATE+'"/>';
+      s+='<rect x="'+lab+'" y="'+(y+19)+'" width="'+Math.max(1,X(r.b)-lab)+'" height="9" fill="'+GOLD+'"/>';
+      s+=t(X(r.a)+7,y+15,pct(r.a),{s:11,c:"#9AA3AC"});
+      s+=t(X(r.b)+7,y+27,pct(r.b),{s:11.5,c:GOLD});
+    } else {
+      var v = mode==="a"?r.a:r.b, c = mode==="a"?SLATE:GOLD;
+      s+='<rect x="'+lab+'" y="'+(y+10)+'" width="'+Math.max(1,X(v)-lab)+'" height="15" fill="'+c+'"/>';
+      s+=t(X(v)+7,y+22,pct(v),{s:12,c:mode==="a"?"#9AA3AC":GOLD});
+    }
+    s+='<line x1="0" x2="'+W+'" y1="'+(y+rh)+'" y2="'+(y+rh)+'" stroke="'+GRID+'" opacity="0.55"/>';
+    s+='<rect class="hit" data-i="'+i+'" x="0" y="'+y+'" width="'+W+'" height="'+rh+'" fill="transparent"/>';
+  }
+  // legend
+  if(mode==="both"){
+    s+='<rect x="'+lab+'" y="8" width="9" height="9" fill="'+SLATE+'"/>'+t(lab+15,16,"September 2023",{s:11});
+    s+='<rect x="'+(lab+128)+'" y="8" width="9" height="9" fill="'+GOLD+'"/>'+t(lab+143,16,"April 2026",{s:11});
+  } else {
+    s+=t(lab,16,mode==="a"?"September 2023":"April 2026",{s:11,c:mode==="a"?"#9AA3AC":GOLD});
+  }
+  return {html:svg(W,H,s),W:W,rows:rows,H:H,lab:lab};
+}
+
+/* ---------- 03 monthly vs annual ---------- */
+function chart3(mode){
+  var W=1000,n=D.months.length;
+  var showY=mode!=="mom", showM=mode!=="yoy";
+  var pad={t:30,r:96,b:38,l:46};
+  var both=showY&&showM;
+  var hY=both?176:(showY?248:0), hM=both?132:(showM?248:0), gap=both?42:0;
+  var H=pad.t+hY+hM+gap+pad.b, iw=W-pad.l-pad.r;
+  function X(i){return pad.l+iw*(i/(n-1));}
+  var s="",i;
+  var momV=D.mom.filter(function(v){return v!=null;});
+  var mmin=Math.min.apply(null,momV), mmax=Math.max.apply(null,momV);
+  mmin=Math.min(0,Math.floor(mmin)-1); mmax=Math.max(0,Math.ceil(mmax)+1);
+  var yTop=pad.t, mTop=pad.t+hY+gap;
+  function YY(v){return yTop+hY*(1-v/40);}
+  function YM(v){return mTop+hM*(1-(v-mmin)/(mmax-mmin));}
+  // x ticks
+  var ticks=[2011,2014,2017,2020,2023,2026];
+  for(i=0;i<ticks.length;i++){
+    var j=-1;for(var k=0;k<n;k++){if(D.months[k]===ticks[i]+"-01"){j=k;break;}}
+    if(j<0)continue;
+    s+=t(X(j),H-pad.b+24,ticks[i],{a:"middle"});
+    s+='<line x1="'+X(j)+'" x2="'+X(j)+'" y1="'+(H-pad.b+4)+'" y2="'+(H-pad.b+8)+'" stroke="'+RULE+'"/>';
+  }
+  if(showY){
+    for(var v=0;v<=40;v+=10){
+      s+='<line x1="'+pad.l+'" x2="'+(pad.l+iw)+'" y1="'+YY(v)+'" y2="'+YY(v)+'" stroke="'+GRID+'"/>';
+      s+=t(pad.l-12,YY(v)+4,v+"%",{a:"end"});
+    }
+    s+=t(pad.l,pad.t-12,"ANNUAL CHANGE, %",{s:10,ls:"0.12em",c:"#767E87"});
+    var runs=[],cur=[];
+    for(i=0;i<n;i++){ if(D.yoy[i]==null){if(cur.length){runs.push(cur);cur=[];}} else cur.push([X(i),YY(D.yoy[i])]); }
+    if(cur.length)runs.push(cur);
+    for(i=0;i<runs.length;i++){
+      var d="M"+runs[i].map(function(p){return p[0].toFixed(1)+" "+p[1].toFixed(1);}).join("L");
+      s+='<path d="'+d+'" fill="none" stroke="'+GOLD+'" stroke-width="1.7" stroke-linejoin="round"/>';
+    }
+  }
+  if(showM){
+    var bw=iw/n*0.62, zero=YM(0);
+    for(var v2=Math.ceil(mmin/4)*4;v2<=mmax;v2+=4){
+      if(v2===0)continue;
+      s+='<line x1="'+pad.l+'" x2="'+(pad.l+iw)+'" y1="'+YM(v2)+'" y2="'+YM(v2)+'" stroke="'+GRID+'"/>';
+      s+=t(pad.l-12,YM(v2)+4,sgn(v2).replace(".0",""),{a:"end"});
+    }
+    s+='<line x1="'+pad.l+'" x2="'+(pad.l+iw)+'" y1="'+zero+'" y2="'+zero+'" stroke="'+RULE+'"/>';
+    s+=t(pad.l-12,zero+4,"0",{a:"end",c:"#9AA3AC"});
+    s+=t(pad.l,mTop-12,"MONTHLY CHANGE, %",{s:10,ls:"0.12em",c:"#767E87"});
+    for(i=0;i<n;i++){
+      if(D.mom[i]==null)continue;
+      var yv=YM(D.mom[i]), hgt=Math.abs(yv-zero);
+      s+='<rect x="'+(X(i)-bw/2).toFixed(1)+'" y="'+(D.mom[i]>=0?yv:zero).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.max(0.6,hgt).toFixed(1)+'" fill="'+SLATE+'"/>';
+    }
+  }
+  var pts=[];
+  for(i=0;i<n;i++){
+    if(D.yoy[i]==null&&D.mom[i]==null)continue;
+    var rws=[];
+    if(showY) rws.push({n:"Annual",f:D.yoy[i]==null?"n/a":pct(D.yoy[i]),c:GOLD,y:D.yoy[i]==null?null:YY(D.yoy[i])});
+    if(showM) rws.push({n:"Monthly",f:D.mom[i]==null?"n/a":sgn(D.mom[i]),c:SLATE,y:D.mom[i]==null?null:YM(D.mom[i])});
+    pts.push({x:X(i),label:ml(D.months[i]),rows:rws});
+  }
+  return {html:frame(W,H,s,2),W:W,pts:pts};
+}
+
+/* ---------- 04 basket ---------- */
+function chart4(){
+  var W=1000,H=330,m={t:30,r:104,b:38,l:48},iw=W-m.l-m.r,ih=H-m.t-m.b;
+  var n=D.idxMonths.length;
+  var all=D.food.concat(D.allItems), lo=Math.floor((Math.min.apply(null,all)-10)/20)*20, hi=Math.ceil((Math.max.apply(null,all)+10)/20)*20;
+  function X(i){return m.l+iw*(i/(n-1));}
+  function Y(v){return m.t+ih*(1-(v-lo)/(hi-lo));}
+  var s="",i;
+  for(var v=lo;v<=hi;v+=40){
+    s+='<line x1="'+m.l+'" x2="'+(m.l+iw)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="'+GRID+'"/>';
+    s+=t(m.l-12,Y(v)+4,v,{a:"end"});
+  }
+  var yrs=[2019,2020,2021,2022,2023,2024,2025,2026];
+  for(i=0;i<yrs.length;i++){
+    var j=-1;for(var k=0;k<n;k++){if(D.idxMonths[k]===yrs[i]+"-07"){j=k;break;}}
+    if(j<0)continue;
+    s+=t(X(j),H-m.b+24,yrs[i],{a:"middle"});
+    s+='<line x1="'+X(j)+'" x2="'+X(j)+'" y1="'+(m.t+ih)+'" y2="'+(m.t+ih+5)+'" stroke="'+RULE+'"/>';
+  }
+  function path(arr){var d="";for(var k=0;k<n;k++){d+=(k?"L":"M")+X(k).toFixed(1)+" "+Y(arr[k]).toFixed(1);}return d;}
+  s+='<path d="'+path(D.allItems)+'" fill="none" stroke="'+SLATE+'" stroke-width="1.8"/>';
+  s+='<path d="'+path(D.food)+'" fill="none" stroke="'+GOLD+'" stroke-width="1.9"/>';
+  var last=n-1;
+  s+='<circle cx="'+X(last)+'" cy="'+Y(D.food[last])+'" r="3" fill="'+GOLD+'"/>';
+  s+='<circle cx="'+X(last)+'" cy="'+Y(D.allItems[last])+'" r="3" fill="'+SLATE+'"/>';
+  s+=t(X(last)+9,Y(D.food[last])+4,"Food & drink",{s:11,c:INK});
+  s+=t(X(last)+9,Y(D.food[last])+19,D.food[last].toFixed(1),{s:12,c:GOLD});
+  s+=t(X(last)+9,Y(D.allItems[last])+4,"All items",{s:11,c:INK});
+  s+=t(X(last)+9,Y(D.allItems[last])+19,D.allItems[last].toFixed(1),{s:12,c:"#9AA3AC"});
+  s+=t(m.l,m.t-12,"INDEX, 2018/19 = 100",{s:10,ls:"0.12em",c:"#767E87"});
+  var pts=[];
+  for(i=0;i<n;i++){
+    pts.push({x:X(i),label:ml(D.idxMonths[i]),rows:[
+      {n:"Food & drink",f:D.food[i].toFixed(1),c:GOLD,y:Y(D.food[i])},
+      {n:"All items",f:D.allItems[i].toFixed(1),c:SLATE,y:Y(D.allItems[i])}]});
+  }
+  return {html:frame(W,H,s,2),W:W,pts:pts};
+}
+
+/* ---------- mount ---------- */
+function mount(id,build){
+  var host=document.getElementById(id);
+  var render=function(){
+    var r=build();
+    host.innerHTML=r.html+'<div class="tip" hidden></div>';
+    if(r.pts) hoverX(host,r.W,r.pts);
+    if(r.rows) bindRows(host,r);
+  };
+  render();
+  return render;
+}
+function bindRows(host,r){
+  var tip=host.querySelector(".tip"), svgEl=host.querySelector("svg");
+  var hits=svgEl.querySelectorAll(".hit");
+  for(var i=0;i<hits.length;i++){
+    hits[i].addEventListener("mousemove",function(e){
+      var idx=+this.getAttribute("data-i"), row=r.rows[idx];
+      var html='<div class="m">'+row.n+'</div>';
+      if(row.a!=null) html+='<div class="r"><span><i class="dot" style="background:'+SLATE+'"></i>Sep 2023</span><span class="v">'+pct(row.a)+'</span></div>';
+      if(row.b!=null) html+='<div class="r"><span><i class="dot" style="background:'+GOLD+'"></i>Apr 2026</span><span class="v">'+pct(row.b)+'</span></div>';
+      html+='<div class="r" style="margin-top:4px"><span>Weight</span><span class="v">'+row.w.toFixed(1)+'%</span></div>';
+      tip.innerHTML=html; tip.hidden=false;
+      var hw=host.clientWidth, tw=tip.offsetWidth;
+      tip.style.left=Math.max(0,hw-tw-4)+"px";
+      tip.style.top=Math.max(0,(e.clientY-svgEl.getBoundingClientRect().top)-30)+"px";
+    });
+    hits[i].addEventListener("mouseleave",function(){tip.hidden=true;});
+  }
+}
+
+var r1=mount("c1",chart1);
+var r2=mount("c2",function(){return chart2("both");});
+var r3=mount("c3",function(){return chart3("both");});
+var r4=mount("c4",chart4);
+var m2="both", m3="both";
+document.getElementById("p2").addEventListener("click",function(e){
+  var b=e.target.closest("button"); if(!b)return;
+  m2=b.getAttribute("data-v");
+  this.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+  r2=null; var host=document.getElementById("c2"); var res=chart2(m2);
+  host.innerHTML=res.html+'<div class="tip" hidden></div>'; bindRows(host,res);
+});
+document.getElementById("p3").addEventListener("click",function(e){
+  var b=e.target.closest("button"); if(!b)return;
+  m3=b.getAttribute("data-v");
+  this.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+  var host=document.getElementById("c3"); var res=chart3(m3);
+  host.innerHTML=res.html+'<div class="tip" hidden></div>'; hoverX(host,res.W,res.pts);
+});
+</script>
+</body>
+</html>
